@@ -58,21 +58,22 @@
     "build": "npm run test && npm run lint && npm pack --dry-run"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "^7.0.3",
-    "@eslint/markdown": "^8.0.3",
+    "@cto.af/eslint-config": "^7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@eslint/markdown": "^9.0.0",
     "@peggyjs/coverage": "^2.0.6",
     "@typescript/native": "npm:typescript@^7.0.2",
     "abnf": "^5.0.5",
-    "eslint-plugin-jsdoc": "^65.3.2",
+    "eslint": "^10.15.0",
+    "eslint-plugin-jsdoc": "^65.5.6",
     "eslint-plugin-markdown": "^5.1.0",
-    "eslint": "^10.12.0",
     "peggy": "^5.1.1",
     "superc8": "^12.7.0",
-    "terser": "^5.51.2",
+    "terser": "^5.51.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.71.2"
+    "typescript-eslint": "^8.74.0"
   },
-  "packageManager": "pnpm@12.13.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }
