@@ -171,7 +171,7 @@ Here are the supported values for `startRule`:
   - 'WWW_Authenticate'
   - 'Unknown_Header'
 
-# Development
+## Development
 
 To try a rule out without having to rebuild, do a variation of this:
 
